@@ -4,9 +4,9 @@ import HomepageClient from './_home/HomepageClient';
 export const metadata: Metadata = {
   // Brand-led title: this page shares a segment with the root layout, so its title template never applies.
   // Absolute keeps that explicit.
-  title: { absolute: 'Fermor - Smart financial decisions for India' },
+  title: { absolute: 'Free EMI, SIP and Income Tax Calculators for India | Fermor' },
   description:
-    'Clarity for every financial decision. Free tools, insights and calculators that help you understand, plan and grow your money - built for India.',
+    'Free calculators for EMI, SIP, FD, income tax and take-home salary, with the full maths shown step by step. No login needed. Educational, not financial advice.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'Fermor - Smart financial decisions for India',
